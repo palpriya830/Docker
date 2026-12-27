@@ -1,0 +1,42 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup Form</title>
+</head>
+<body>
+
+    <h2>Signup Form</h2>                                       # {% if error %} checks whether an error was passed from Python.
+    {% if error %}                                             # {{ error }} displays that error.
+    <p style="color: red;">{{ error }}</p>                   # {% endif %} ends the condition.
+    {% endif %}
+
+    <form action="/submit" method="POST">
+
+        <label for="firstname">First Name:</label>
+        <input type="text" name="firstname" id="firstname" required>
+        <br><br>
+
+        <label for="lastname">Last Name:</label>
+        <input type="text" name="lastname" id="lastname" required>
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" required>
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" required>
+        <br><br>
+
+        <label for="mobile">Mobile Number:</label>
+        <input type="tel" name="mobile" id="mobile" required>
+        <br><br>
+
+        <button type="submit">Sign Up</button>
+
+    </form>
+
+</body>
+</html>
+```
